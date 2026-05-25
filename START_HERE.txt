@@ -1,0 +1,59 @@
+═══════════════════════════════════════════════════════════
+  🧘  REAL LIFE YOGA — WEBSITE v2.0 (LIGHT THEME)
+═══════════════════════════════════════════════════════════
+
+✨ WHAT'S NEW IN v2.0:
+  ✅ Elegant cream + maroon + gold theme (light & premium)
+  ✅ Proper Logo matching your uploaded image
+  ✅ 6 SEPARATE PAGES (multi-page navigation):
+       Home, Our Story, Programs, Reviews, Branches, Contact
+  ✅ Dedicated REVIEWS PAGE with 32+ real reviews
+  ✅ Filter reviews by branch
+  ✅ Neat, clean, elegant design
+
+───────────────────────────────────────────────────────────
+STEP 1 — DELETE OLD node_modules (IMPORTANT!)
+───────────────────────────────────────────────────────────
+
+  Open this folder, delete the "node_modules" folder if exists.
+  Then in PowerShell run:
+
+  > npm install
+  > npm run dev
+
+  Open browser: http://localhost:5173
+
+───────────────────────────────────────────────────────────
+STEP 2 — PUSH TO GITHUB
+───────────────────────────────────────────────────────────
+
+  > git init
+  > git add .
+  > git commit -m "Real Life Yoga v2 - light theme + multi-page"
+  > git branch -M main
+  > git remote add origin YOUR_REPO_URL
+  > git push -u origin main
+
+  (If already on GitHub, just do: git add . && git commit -m "v2" && git push)
+
+───────────────────────────────────────────────────────────
+STEP 3 — DEPLOY TO VERCEL (60 seconds)
+───────────────────────────────────────────────────────────
+
+  Go to vercel.com → Import GitHub repo → Deploy → DONE!
+
+═══════════════════════════════════════════════════════════
+  PAGES IN YOUR WEBSITE:
+═══════════════════════════════════════════════════════════
+
+  / ............ Home page (cinematic hero + intro)
+  /about ....... Our Story (3 chapters)
+  /programs .... All 6 programs detailed
+  /reviews ..... 32+ Google reviews with branch filter
+  /branches .... 4 branches with maps + contact
+  /contact ..... FREE trial booking form
+
+═══════════════════════════════════════════════════════════
+  Need help? Phone: +91 99799 82229
+  🙏 Om Namah Shivay
+═══════════════════════════════════════════════════════════
